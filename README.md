@@ -18,6 +18,12 @@
 
 **[Vidance](https://github.com/ChangHsinYuan/vidance)** —— 中文一句话概念，交给它：LLM 编剧 → 视频生成 → 双引擎配音 → 多模态审片 → 自动合成有声短片
 
+<br/>
+
+![GS-Roam](./assets/gsroam.gif)
+
+**[GS-Roam](https://github.com/ChangHsinYuan/GS-Roam)** —— 高斯地图 + 相机轨迹，浏览器里骑行漫游：插件式 3DGS 漫游查看器，[在线 Demo](https://changhsinyuan.github.io/GS-Roam/web-demo/) 免安装直接逛
+
 </div>
 
 ---
